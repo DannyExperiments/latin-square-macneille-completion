@@ -7,4 +7,3 @@ version: "1.0.0"
 date-released: 2026-11-29
 doi: "10.5281/zenodo.24638413"
 repository-code: "https://github.com/DannyExperiments/latin-square-macneille-completion"
-type: article

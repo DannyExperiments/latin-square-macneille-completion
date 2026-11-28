@@ -1,8 +1,8 @@
 # The MacNeille completion of the Latin-square Bruhat order at order four
 
 [![Repository verification](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/verify.yml/badge.svg)](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/verify.yml)
-[![Exact lattice replay](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/replay.yml/badge.svg)](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/replay.yml)
-[![Partial Lean verification](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/lean.yml/badge.svg)](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/lean.yml)
+[![Partial Lean check · cut witness](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/lean.yml/badge.svg)](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/lean.yml)
+[![Finite lattice replay](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/replay.yml/badge.svg)](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/replay.yml)
 [![PDF build](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/pdf.yml/badge.svg)](https://github.com/DannyExperiments/latin-square-macneille-completion/actions/workflows/pdf.yml)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24638413-blue)](https://doi.org/10.5281/zenodo.24638413)
 
