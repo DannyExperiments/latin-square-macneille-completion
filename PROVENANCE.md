@@ -1,0 +1,1 @@
+The submitted proof packet had SHA-256 bfb852eae8b118f58be77dd84668d19563498a40e7365baf76c6f022b3b9dd4b. The canonical decompressed cut list had SHA-256 27daedf792092eb4f0a612cb12fd22dcfd134c2556b9bca8b8abca7439ef4908. Both the delivered list and the independently regenerated list have this digest.

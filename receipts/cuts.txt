@@ -1,0 +1,11 @@
+n=4, squares=576, pairs=42729, cuts=45348, sha256=27daedf792092eb4f0a612cb12fd22dcfd134c2556b9bca8b8abca7439ef4908
+witness principal square indices: 6 17 4
+6 1234/2413/3142/4321 principal cut [0, 6]
+17 1234/4123/3412/2341 principal cut [0, 2, 17]
+4 1234/2341/3412/4123 principal cut [0, 1, 4]
+Y join Z [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 16, 17]
+X meet Y [0]
+X meet Z [0]
+lhs [0, 6]
+rhs [0]
+corner inequalities C(X) < C(Y), C(X) < C(Z): [[(2, 2, 1)], [(2, 2, 3)]]

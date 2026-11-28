@@ -1,0 +1,1 @@
+The paper, its TeX and bibliography are in paper/. The complete ordered object, cardinality and reduced context are in object/. The proof, code, formalized certificate, worked figure, audits and replay outputs have dedicated directories. SHA256SUMS.txt identifies individual release files.

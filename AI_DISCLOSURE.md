@@ -1,0 +1,1 @@
+DannyExperiments directed this project. ChatGPT Astra 6.2 audited the order-theoretic proof, replayed the supplied programs and prepared the release. The packet records additional automated internal reviews without naming every model. No AI system is proposed as an author.
